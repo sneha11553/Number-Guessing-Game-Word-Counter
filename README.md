@@ -53,3 +53,8 @@ python3 game_and_word_counter.py
 ## Note on common words
 
 Words like "the" and "and" dominate the results, so the word counter can skip them when you answer `y` to the question.
+
+<img width="1012" height="752" alt="Screenshot 2026-11-30 at 10 39 54 AM" src="https://github.com/user-attachments/assets/eaa2c61d-8559-409a-8da2-0fbb966cf4cc" />
+
+<img width="1027" height="744" alt="Screenshot 2026-11-30 at 10 40 44 AM" src="https://github.com/user-attachments/assets/bc9b30c1-38a4-4476-81d9-da67314fc238" />
+
